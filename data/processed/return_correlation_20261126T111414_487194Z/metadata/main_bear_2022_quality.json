@@ -1,0 +1,46 @@
+{
+  "symbols": 300,
+  "calendar_sessions": 214,
+  "possible_obs": 64200,
+  "valid_obs": 64092,
+  "missing_obs": 108,
+  "valid_share": 0.998318,
+  "missing_by_status": {
+    "NO_OHLC_RECORD": 63,
+    "NO_PREV_CLOSE": 39,
+    "INVALID_PRICE": 0,
+    "PRE_LISTING": 4,
+    "FIRST_OBSERVATION": 2,
+    "AFTER_LAST_RECORD": 0,
+    "COLLECTION_INCOMPLETE": 0
+  },
+  "symbols_with_missing": 23,
+  "symbols_with_outlier_any": 134,
+  "symbols_with_abs_gt_16": 5,
+  "obs_abs_simple_gt_16": 5,
+  "obs_robust_z": 1361,
+  "obs_outlier_any": 1361,
+  "obs_board_band": 94,
+  "duplicate_symbol_date": 0,
+  "nonfinite_returns": 0,
+  "log_return_stats": {
+    "n": 64092,
+    "min": -0.19611488097281296,
+    "max": 0.1627071768449832,
+    "mean": -0.004294916365935192,
+    "median": 0.0,
+    "std": 0.03389731446212441,
+    "skewness": -0.3337879908921604,
+    "excess_kurtosis": 1.1651526531686338
+  },
+  "simple_return_stats": {
+    "n": 64092,
+    "min": -0.17808219346289522,
+    "max": 0.1766920765492377,
+    "mean": -0.00371559384832522,
+    "median": 0.0,
+    "std": 0.03360264503534317,
+    "skewness": -0.1779333985337238,
+    "excess_kurtosis": 1.1221388829505852
+  }
+}

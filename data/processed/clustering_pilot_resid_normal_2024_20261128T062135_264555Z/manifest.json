@@ -1,0 +1,90 @@
+{
+  "run_dir": "clustering_pilot_resid_normal_2024_20261128T062135_264555Z",
+  "case": "resid_normal_2024",
+  "created_utc": "2026-11-28T06:21:35+00:00",
+  "finished_utc": "2026-11-28T06:21:39+00:00",
+  "inputs": {
+    "case": "resid_normal_2024",
+    "case_label": "Market-adjusted Normal 2024",
+    "period": "normal_2024",
+    "branch": "resid",
+    "branch_meaning": "market-adjusted: per-period OLS residuals on VNINDEX log return",
+    "pre_clustering_run": "pre_clustering_20261126T113104_788184Z",
+    "pre_clustering_sha256": {
+      "correlation/normal_2024_resid_pearson_distance.csv": "3bf6ba9a667fa1f62f5e6b05052599f5b80a12917aae8e97fc28a2198d2de7be",
+      "correlation/normal_2024_resid_pearson.csv": "aee87572cbb3ca90f64cbc13d5c2a97047d3a720e7a1822056816de4b02d2b14"
+    },
+    "return_correlation_run": "return_correlation_20261126T111414_487194Z",
+    "return_correlation_sha256": {
+      "metadata/main_symbols.csv": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7"
+    },
+    "files": [
+      {
+        "source": "pre_clustering",
+        "run": "pre_clustering_20261126T113104_788184Z",
+        "path": "correlation/normal_2024_resid_pearson_distance.csv",
+        "sha256": "3bf6ba9a667fa1f62f5e6b05052599f5b80a12917aae8e97fc28a2198d2de7be",
+        "verified": [
+          "actual",
+          "pinned",
+          "SHA256SUMS.txt",
+          "manifest.json"
+        ]
+      },
+      {
+        "source": "pre_clustering",
+        "run": "pre_clustering_20261126T113104_788184Z",
+        "path": "correlation/normal_2024_resid_pearson.csv",
+        "sha256": "aee87572cbb3ca90f64cbc13d5c2a97047d3a720e7a1822056816de4b02d2b14",
+        "verified": [
+          "actual",
+          "pinned",
+          "SHA256SUMS.txt",
+          "manifest.json"
+        ]
+      },
+      {
+        "source": "return_correlation",
+        "run": "return_correlation_20261126T111414_487194Z",
+        "path": "metadata/main_symbols.csv",
+        "sha256": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7",
+        "verified": [
+          "actual",
+          "pinned",
+          "SHA256SUMS.txt",
+          "manifest.json"
+        ]
+      }
+    ]
+  },
+  "code_sha256": {
+    "src/analysis/clustering.py": "7db7a5c052fe96124a3fcae92d3bb708de434f220ce9a267daf06109b3f6068f",
+    "src/visualization/clustering_figures.py": "13d5f34fe86a2c7352610681a8876f2c2b9155752a5179aa516a75da8d04a9e9",
+    "src/analysis/pre_clustering.py": "44dfcb4daa0106f5f30c7e94016f54051a3c601a54832c1e5382731dbad9159e",
+    "src/visualization/correlation_figures.py": "b362f78cc2c7fd83132abd2b824489ac44f5cd8036c468ab2e6cdef0dd3b2d65"
+  },
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "files": {
+    "diagnostics/cluster_by_exchange.csv": "f85cb63b56689bf62f3576c27f7f643c713a9664ce8de5323c2d629dd4c85c6a",
+    "diagnostics/cluster_sizes_by_k.csv": "086dfd5ea708ce16cf522616cd07e515914693975726b40e02304462e609527b",
+    "diagnostics/input_validation.json": "39c28a5e25f28c5c22b924b53f124c7842c7e9627f505124cfaa2a3e5ee87cd4",
+    "diagnostics/silhouette_by_k.csv": "c3e2c1461761e894e22bf65dba2bf28d994e041203b2e501300dd9c36f97d72a",
+    "diagnostics/silhouette_samples_by_k.csv": "9b26e387ba0425c54186fd42115c05683bedc6ca9be5e58b4817637fbdc23516",
+    "diagnostics/thd_by_k.csv": "410cefd0893d4b686f22aee88e3d7bff0a1c8acd0e1d366288e629d05c4b309d",
+    "figures/cluster_sizes_by_k.png": "91c256e6708d3ec3e2c8ee766c74ec428489c1828dbfd730e28d031e9152beb1",
+    "figures/dendrogram_resid_normal_2024_average.png": "f2a7c0b3b01181aca87fc6a8c2c5952824970c4e37dda9fdef4958d8fb16cb53",
+    "figures/silhouette_by_k.png": "ffde507dcba830c776accb4cdef8ccd7aa28c1fb80cc5089d292cdcf754ad138",
+    "metadata/run_config.json": "5fa2303806e6b1cb19de6251ad0ea61e0cc1398b9b01cfed62c60d61549a1e2a",
+    "reference/cluster_labels_k2_k10.csv": "e06f5d3ddb693fa7560cca47150169afb6a0cd798774de3528babf212abcf065",
+    "reference/cophenetic.json": "5c9ecaf6d96853641b5f81496c9a6062e1ba36fd1e3fd1b0f354c11b9b3e8b4e",
+    "reference/linkage_matrix.csv": "1b235739dcefb31bf4bd704cbb7e06b954c7f7256849ec59c44e04fbf837e146",
+    "reference/merge_heights.json": "a0ec7dc3c5792d42cfb238114142bf344917e95050cdae512a8c7441514efe8f"
+  }
+}

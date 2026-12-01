@@ -1,0 +1,139 @@
+{
+  "case": "resid_bear_2022",
+  "spec": "reports/P2B_MINIMAL_IMPLEMENTATION_SPEC_V2.md",
+  "calendar": {
+    "source": "VNINDEX trading_date trong PERIOD_BOUNDS",
+    "n_sessions": 214,
+    "first": "2022-01-06",
+    "last": "2022-11-15"
+  },
+  "coverage_threshold": 270,
+  "coverage_fraction": "9/10",
+  "excluded_sessions": [],
+  "n_min_common_obs": 195,
+  "delta": 0.0716114874039433,
+  "delta_formula": "1/sqrt(n_min)",
+  "delta_note": "delta = 1/sqrt(n_min) là ngưỡng thực dụng về độ lớn, không phải kiểm định thống kê; nhãn không mang ý nghĩa thống kê hay kinh tế.",
+  "primary_K": 8,
+  "core12": [
+    "ACB",
+    "BID",
+    "CTG",
+    "MBB",
+    "MSB",
+    "OCB",
+    "SHB",
+    "STB",
+    "TCB",
+    "TPB",
+    "VIB",
+    "VPB"
+  ],
+  "rules": {
+    "comparison_1_2": {
+      "not_sensitive": "|Δ| < δ",
+      "partially_sensitive": "δ ≤ |Δ| < 2δ",
+      "sensitive": "|Δ| ≥ 2δ"
+    },
+    "comparison_3": {
+      "not_sensitive": "J3 ≥ 3/4 và đủ 12/12 mã lõi trong cụm chứa lõi dưới B1",
+      "partially_sensitive": "1/2 < J3 < 3/4, hoặc J3 ≥ 3/4 nhưng < 12 mã lõi",
+      "sensitive": "J3 ≤ 1/2"
+    },
+    "aggregate": "không nhạy nếu cả ba không nhạy; nhạy nếu so sánh 3 nhạy hoặc ≥ 2 so sánh nhạy; còn lại nhạy một phần"
+  },
+  "inputs_verified": [
+    {
+      "key": "returns",
+      "run": "return_correlation_20261126T111414_487194Z",
+      "path": "returns/main_bear_2022_log_return_wide.csv",
+      "sha256": "95216b80dd3988c686dbe1ac2d35f9127cbc8a27bb5d8f92443b3402f3bb054a",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned",
+        "run_config.json:inputs/rc_sha256/None"
+      ]
+    },
+    {
+      "key": "symbols",
+      "run": "return_correlation_20261126T111414_487194Z",
+      "path": "metadata/main_symbols.csv",
+      "sha256": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned",
+        "run_config.json:inputs/rc_sha256/None"
+      ]
+    },
+    {
+      "key": "index",
+      "run": "collection_full1519_20261125_20261125T143603_110275Z",
+      "path": "index_calendar_ohlc.parquet",
+      "sha256": "6ea91806befc6821d186d70dc235b8c0a865ed4e4c1f8362cc7f7fcba4956158",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "pinned",
+        "run_config.json:inputs/collection_sha256/None"
+      ]
+    },
+    {
+      "key": "universe",
+      "run": "reference",
+      "path": "stock_universe_ssi_pilot_prices_20261125T093611_548635Z.csv",
+      "sha256": "60715c2b91ff3195fd5ac523a28b735a6d44cf893f84b3d918cfc73b72136f47",
+      "verified": [
+        "actual",
+        "pinned",
+        "stock_universe_ssi_pilot_prices_20261125T093611_548635Z.json:csv_sha256"
+      ]
+    },
+    {
+      "key": "p1_labels",
+      "run": "clustering_pilot_resid_bear_2022_20261128T061201_298457Z",
+      "path": "reference/cluster_labels_k2_k10.csv",
+      "sha256": "d5d417b8f360eaadbb996e870f920148556d6b418235a332153eebfe3749e9ca",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    },
+    {
+      "key": "p1_dist",
+      "run": "pre_clustering_20261126T113104_788184Z",
+      "path": "correlation/bear_2022_resid_pearson_distance.csv",
+      "sha256": "3b4c398cc0218415877724ae0a4995ccae5ecda69567737cb8637250e7f96444",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    },
+    {
+      "key": "p1_corr",
+      "run": "pre_clustering_20261126T113104_788184Z",
+      "path": "correlation/bear_2022_resid_pearson.csv",
+      "sha256": "585184fa983cb504a7049b9e70351f95d9b4ea4294ec18d4315f7aca9ba414d7",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    }
+  ],
+  "code_sha256": {
+    "src/analysis/benchmark_sensitivity.py": "24f7f665b50bc50d882a02ee131a083ea02becf929306fdd0467a3af897955b9",
+    "src/analysis/stability.py": "d268753f9430d3334c863ba76b85032b0f42f6b7e654a12a5d60be61ab379f5f",
+    "src/analysis/clustering.py": "7db7a5c052fe96124a3fcae92d3bb708de434f220ce9a267daf06109b3f6068f",
+    "src/analysis/pre_clustering.py": "44dfcb4daa0106f5f30c7e94016f54051a3c601a54832c1e5382731dbad9159e",
+    "src/analysis/returns_correlation.py": "935272d4653c94f01c4672f72068bacd3bfce1bbe71e6495df6f4a5502f2698e"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "run_dir": "stability_resid_normal_2024_B300_L6_20261128T144251_926592Z",
+  "case": "resid_normal_2024",
+  "B": 300,
+  "L": 6,
+  "seed": 20261128,
+  "ks": [
+    2,
+    8,
+    10
+  ],
+  "inputs": [
+    {
+      "key": "returns",
+      "run": "return_correlation_20261126T111414_487194Z",
+      "path": "returns/main_normal_2024_log_return_wide.csv",
+      "sha256": "3a96fe7c97a437e3bbb11868782c7e137238579bb397683448e601c490979c0a",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned",
+        "run_config.json:inputs/rc_sha256/None"
+      ]
+    },
+    {
+      "key": "symbols",
+      "run": "return_correlation_20261126T111414_487194Z",
+      "path": "metadata/main_symbols.csv",
+      "sha256": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned",
+        "run_config.json:inputs/rc_sha256/None"
+      ]
+    },
+    {
+      "key": "index",
+      "run": "collection_full1519_20261125_20261125T143603_110275Z",
+      "path": "index_calendar_ohlc.parquet",
+      "sha256": "6ea91806befc6821d186d70dc235b8c0a865ed4e4c1f8362cc7f7fcba4956158",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "pinned",
+        "run_config.json:inputs/collection_sha256/None"
+      ]
+    },
+    {
+      "key": "universe",
+      "run": "reference",
+      "path": "stock_universe_ssi_pilot_prices_20261125T093611_548635Z.csv",
+      "sha256": "60715c2b91ff3195fd5ac523a28b735a6d44cf893f84b3d918cfc73b72136f47",
+      "verified": [
+        "actual",
+        "pinned",
+        "stock_universe_ssi_pilot_prices_20261125T093611_548635Z.json:csv_sha256"
+      ]
+    },
+    {
+      "key": "p1_labels",
+      "run": "clustering_pilot_resid_normal_2024_20261128T062135_264555Z",
+      "path": "reference/cluster_labels_k2_k10.csv",
+      "sha256": "e06f5d3ddb693fa7560cca47150169afb6a0cd798774de3528babf212abcf065",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    },
+    {
+      "key": "p1_dist",
+      "run": "pre_clustering_20261126T113104_788184Z",
+      "path": "correlation/normal_2024_resid_pearson_distance.csv",
+      "sha256": "3bf6ba9a667fa1f62f5e6b05052599f5b80a12917aae8e97fc28a2198d2de7be",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    },
+    {
+      "key": "p1_corr",
+      "run": "pre_clustering_20261126T113104_788184Z",
+      "path": "correlation/normal_2024_resid_pearson.csv",
+      "sha256": "aee87572cbb3ca90f64cbc13d5c2a97047d3a720e7a1822056816de4b02d2b14",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    }
+  ],
+  "code_sha256": {
+    "src/analysis/stability.py": "d268753f9430d3334c863ba76b85032b0f42f6b7e654a12a5d60be61ab379f5f",
+    "src/analysis/clustering.py": "7db7a5c052fe96124a3fcae92d3bb708de434f220ce9a267daf06109b3f6068f",
+    "src/analysis/pre_clustering.py": "44dfcb4daa0106f5f30c7e94016f54051a3c601a54832c1e5382731dbad9159e"
+  },
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "n_valid": 300,
+  "n_failed": 0,
+  "files": {
+    "bank/bank_core_summary.json": "3d9586a7c49c43c37bac8dfc0676cc3063c0019bcb4ca49282466c92ffd2f10c",
+    "bank/bank_intruders_k10.csv": "e809b0f2283a124d1162683084346263cdbdd6831e848f7d3dc5ec247d0c034a",
+    "bank/bank_intruders_k2.csv": "a2efb67a929c939ee5e86e430560ac4ff1cdd098cbba95089984c6b043e1dd28",
+    "bank/bank_intruders_k8.csv": "0be1a006008d25f2ca83dbdb2b44e00e609cf6fe15855d02d4722e805eaa9f25",
+    "bank/bank_pairs_k10.csv": "5c44ce2f8aebb9712152370e737bbcadf2ecd58c9c2a1121ff5efe89f5bb5589",
+    "bank/bank_pairs_k2.csv": "42e38e870fdd11ce1afacfe3b563880c87cd8a2c5304be09ef35c2ccca3a323a",
+    "bank/bank_pairs_k8.csv": "e2c2a65d3e5b392aa61692705b9cafa77a55b02339e811217f2f7da4413c3910",
+    "bootstrap/beta_banks.csv": "9fdf4adea38b6a90e777ec7f3c95727df03940ee49ea9120dc66a1b1f818eb93",
+    "bootstrap/day_indices.csv": "ce0c25db02458d6a1e19052bc792b82053c1d53bd7a5e9b00413e2f73aac0f44",
+    "bootstrap/labels_k10.csv": "4ce91eed9ee2782bf706230cb293bf8290aa344ee8ed629f9c79469e4d7a4ce4",
+    "bootstrap/labels_k2.csv": "7f637c519a985868c034dc8fa45864854401f9ee5cc4079f5408e912aa0e0f3f",
+    "bootstrap/labels_k8.csv": "ac105ac2e953a5434ca3e42040e28a799dec6a6ef980d4e9a3e47b932c598b1c",
+    "bootstrap/replicates.csv": "922b45c87a2d9e5ee1845f840beddfab805c6c093635a3c581c960d4af6d18b0",
+    "metadata/replicate_seconds.csv": "b582e2a52f1a4d7f24e1b6e99be3707c2371d91a6a9f4fb302e77b9dcc88967c",
+    "metadata/run_config.json": "8fcafcecb604a4e0bea3303bb3b9da1e680794ef96d4bc67b3abd0f4cf3a08c5",
+    "reference/reference_check.json": "fd80b8a44e0a139082022752b722374f4a2b71301ed099cc7a00345fcacd0503",
+    "reference/reference_labels_k2_k10.csv": "b82c99b7e0adb32d99f7f63c15cf22683eba84b89b1fde285ecca604b073a821",
+    "stability/ari_summary.csv": "5b27f82c7086b772d22ae82fbd86ec2451173dc7d3eb8af0b4c37ce25cb6373b",
+    "stability/coassociation_k10.csv": "0b166fe486a92811761d23281d47032cba2aa8a1b94fb13d9efec50c1e959930",
+    "stability/coassociation_k2.csv": "dc45be290875241b8953ee542e9f3467ccea491bb07e5c75ab875fdfae0d9cb8",
+    "stability/coassociation_k8.csv": "90a95f563f1cfa739b20be6aec6f67fb123588b2a768ca64fa2a047adb933e21",
+    "stability/jaccard_by_cluster_k10.csv": "19cd76091afb0851e5b17c6c375a86a5a5146189cb3eae7e1f3f3714129b36e3",
+    "stability/jaccard_by_cluster_k2.csv": "6966af11809400c01ccd17d7301e921931adc556d11f0165fdb4762026dbc56a",
+    "stability/jaccard_by_cluster_k8.csv": "12c7ad3860389fdea9bb8d0ae560ba95749688f26244f53fdb3f6d84bc5eca56",
+    "stability/size_distribution_k10.csv": "09141f3713cdcae2ae649fb46f0e042b0cbe454a5f0fed7b6d5f2432c442e552",
+    "stability/size_distribution_k2.csv": "fd09365ee08f5ee36a828d5dd2e679a86c5c2dcba93f9e78480cd33b22e30a88",
+    "stability/size_distribution_k8.csv": "47678ef4a4408b25c5019f8bb1a15b9f9df5bae7afcea4d6914902d88e676f93",
+    "stability/stock_stability_k10.csv": "7a8596a140a54d5e8f50a8d11207bcdd3257973ab2d2edcb4fc0a3823d5a8f05",
+    "stability/stock_stability_k2.csv": "d7941b696b0e7e131bf4c3eb730f265623b412e60b748f64fa2917e2d785d6e4",
+    "stability/stock_stability_k8.csv": "0263271ef934e7bef7f746f23a7235a5177a9f8b5a21b4db1510269d6ee79159",
+    "stability/triangle_summary.csv": "15fc43fc419fedc1dd5bf0068ab69523603ac367a78f205955b6c952a786b708"
+  }
+}

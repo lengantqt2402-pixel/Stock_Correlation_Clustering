@@ -1,0 +1,129 @@
+{
+  "run_dir": "benchmark_sensitivity_resid_normal_2024_20261129T085145_672777Z",
+  "case": "resid_normal_2024",
+  "inputs": [
+    {
+      "key": "returns",
+      "run": "return_correlation_20261126T111414_487194Z",
+      "path": "returns/main_normal_2024_log_return_wide.csv",
+      "sha256": "3a96fe7c97a437e3bbb11868782c7e137238579bb397683448e601c490979c0a",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned",
+        "run_config.json:inputs/rc_sha256/None"
+      ]
+    },
+    {
+      "key": "symbols",
+      "run": "return_correlation_20261126T111414_487194Z",
+      "path": "metadata/main_symbols.csv",
+      "sha256": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned",
+        "run_config.json:inputs/rc_sha256/None"
+      ]
+    },
+    {
+      "key": "index",
+      "run": "collection_full1519_20261125_20261125T143603_110275Z",
+      "path": "index_calendar_ohlc.parquet",
+      "sha256": "6ea91806befc6821d186d70dc235b8c0a865ed4e4c1f8362cc7f7fcba4956158",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "pinned",
+        "run_config.json:inputs/collection_sha256/None"
+      ]
+    },
+    {
+      "key": "universe",
+      "run": "reference",
+      "path": "stock_universe_ssi_pilot_prices_20261125T093611_548635Z.csv",
+      "sha256": "60715c2b91ff3195fd5ac523a28b735a6d44cf893f84b3d918cfc73b72136f47",
+      "verified": [
+        "actual",
+        "pinned",
+        "stock_universe_ssi_pilot_prices_20261125T093611_548635Z.json:csv_sha256"
+      ]
+    },
+    {
+      "key": "p1_labels",
+      "run": "clustering_pilot_resid_normal_2024_20261128T062135_264555Z",
+      "path": "reference/cluster_labels_k2_k10.csv",
+      "sha256": "e06f5d3ddb693fa7560cca47150169afb6a0cd798774de3528babf212abcf065",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    },
+    {
+      "key": "p1_dist",
+      "run": "pre_clustering_20261126T113104_788184Z",
+      "path": "correlation/normal_2024_resid_pearson_distance.csv",
+      "sha256": "3bf6ba9a667fa1f62f5e6b05052599f5b80a12917aae8e97fc28a2198d2de7be",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    },
+    {
+      "key": "p1_corr",
+      "run": "pre_clustering_20261126T113104_788184Z",
+      "path": "correlation/normal_2024_resid_pearson.csv",
+      "sha256": "aee87572cbb3ca90f64cbc13d5c2a97047d3a720e7a1822056816de4b02d2b14",
+      "verified": [
+        "SHA256SUMS.txt",
+        "actual",
+        "manifest.json",
+        "pinned"
+      ]
+    }
+  ],
+  "code_sha256": {
+    "src/analysis/benchmark_sensitivity.py": "24f7f665b50bc50d882a02ee131a083ea02becf929306fdd0467a3af897955b9",
+    "src/analysis/stability.py": "d268753f9430d3334c863ba76b85032b0f42f6b7e654a12a5d60be61ab379f5f",
+    "src/analysis/clustering.py": "7db7a5c052fe96124a3fcae92d3bb708de434f220ce9a267daf06109b3f6068f",
+    "src/analysis/pre_clustering.py": "44dfcb4daa0106f5f30c7e94016f54051a3c601a54832c1e5382731dbad9159e",
+    "src/analysis/returns_correlation.py": "935272d4653c94f01c4672f72068bacd3bfce1bbe71e6495df6f4a5502f2698e"
+  },
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "files": {
+    "benchmark/b1_loo_check.json": "9b80198ac698e1cd8d658c89448b44ad78bbe503f9f1765b0decc4e3bd51d331",
+    "benchmark/b1_loo_matrix.csv": "78c7653403b1e482d423965e8bf4340163278b3d6e2ecffa8bbeea3ba78d7056",
+    "clustering/diagnostics.json": "4eeb03ffc15a8720374688a4868e70ef4103bf7da6bd62cb6ba92ad25103b98c",
+    "clustering/labels_k2_k10_b0.csv": "ad51dbe08fe5f4ddc9f8775b8d29d2d4dc7ab8b268511c4488a366932be94fe4",
+    "clustering/labels_k2_k10_b1.csv": "3357aefece728eca910fd6d266c79a933b0a8298fc890cc178c65ac049bdcb64",
+    "compare/bank_cluster_k10.json": "d04c376de63e46e8c0af18450a973bbaeaad02b0082775154b806113488d6030",
+    "compare/bank_cluster_k2.json": "e5d95d8490460403fbaeff96048699c1ef4935f3f1f9355ad8b1131fc2d3b3cb",
+    "compare/bank_cluster_k8.json": "eb948191e6531520165e677f1a02b891b399a66942d64a4ed7a45034220c000a",
+    "compare/bootstrap_reference_k8.json": "6cca2d4728366325efb7c1f7cdbca15d823449b5493f5d2096507ea8fc0d831a",
+    "compare/core_pairs.csv": "f3f0287ab9bb57a942f1284254977c5057f9046c8a0d4a882097fd4ffe0828dd",
+    "compare/mean_resid_corr.csv": "12265c1d87236c7a21c5fbfde4c0b4c976052e7c6cb94d667e6344f037a420f9",
+    "correlation/n_common.csv": "af68d7afa2ff344b614ca54287c34e80e28370d6e40d38ab7443d7ae58dc9b6c",
+    "correlation/resid_pearson_b0.csv": "f2a0dbb8394d69ff9dfe3bd647301ec6e7a3706956ff3d42d20cccd3fa498908",
+    "correlation/resid_pearson_b1.csv": "7d6832c7df52cca48e80c386372d0a1358082d4fc41ec6f30629da7c4cc5ead8",
+    "coverage/daily_coverage.csv": "5750540c97bf5d2c695dedb2e5bb16686839cd9dcc25c2701ab904ce394f997d",
+    "metadata/run_config.json": "72054adf32e793283369a10bd2aa65947c8373d0877fa57d355912f045c4ce97",
+    "ols/betas_b0.csv": "78bf6209b748539fda8bd1e64441ada13e889a3c7aec702277b610279d0c2096",
+    "ols/betas_b1.csv": "a1e4c95a3dd3aabfe93473ea3441cb2bfdd7d50be814360da044e20a40daeeaf",
+    "preregistration.json": "c65d5f8f3f590ff0366b4aae49221aaae8d3b4dbb29b96041cc35cd3478557cb",
+    "reference/reference_check_b0.json": "fd80b8a44e0a139082022752b722374f4a2b71301ed099cc7a00345fcacd0503",
+    "summary/sensitivity_summary.json": "7f5a7b038238e6d500b863847f5e74eab4a6a14dd8c8dc31ea5c2e61b6985136"
+  }
+}

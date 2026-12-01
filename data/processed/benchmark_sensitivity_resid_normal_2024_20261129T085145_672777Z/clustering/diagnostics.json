@@ -1,0 +1,17 @@
+{
+  "b0": {
+    "silhouette_k2": 0.054498788767210635,
+    "silhouette_k8": 0.010290415259267393,
+    "silhouette_k10": 0.011203800142549266,
+    "n_tri_viol": 0,
+    "tri_max_excess": 0.0
+  },
+  "b1": {
+    "silhouette_k2": 0.016319854443360714,
+    "silhouette_k8": 0.018881726871223626,
+    "silhouette_k10": 0.020493879771814758,
+    "n_tri_viol": 0,
+    "tri_max_excess": 0.0
+  },
+  "note": "Chỉ mô tả; không dùng để phân loại."
+}

@@ -1,0 +1,18 @@
+{
+  "rho_equal_p1": true,
+  "dist_equal_p1": true,
+  "board_equal_p1": true,
+  "max_abs_diff_rho": 0.0,
+  "max_abs_diff_dist": 0.0,
+  "labels_equal_p1": {
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true,
+    "8": true,
+    "9": true,
+    "10": true
+  }
+}

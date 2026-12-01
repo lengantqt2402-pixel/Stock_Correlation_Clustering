@@ -1,0 +1,45 @@
+# Stock_Correlation_Clustering — thư viện Python
+# Môi trường: Python 3.14.2, Windows 64-bit, .venv trong thư mục dự án.
+# Cận dưới = phiên bản ĐẦU TIÊN có bản cài sẵn (wheel) cho Python 3.14 trên Windows
+# (kiểm tra trên PyPI ngày 25/11/2026), để pip không phải tự biên dịch mã nguồn.
+#
+# Cài phần BẮT BUỘC:   python -m pip install -r requirements.txt
+# Phần TÙY CHỌN ở cuối file đang bị chú thích (#); bỏ dấu # dòng nào muốn cài.
+
+# ---------------- BẮT BUỘC ----------------
+# Xử lý bảng dữ liệu (giá theo mã x ngày)
+pandas>=2.3.3,<4
+# Tính toán số học, ma trận lợi suất
+numpy>=2.3.2,<3
+# Phân cụm phân cấp (scipy.cluster.hierarchy), khoảng cách, thống kê
+scipy>=1.16.1,<2
+# Chỉ số so sánh cụm (ARI, NMI, silhouette), các thuật toán phân cụm khác
+scikit-learn>=1.7.2,<2
+# Vẽ biểu đồ
+matplotlib>=3.10.5,<4
+# Heatmap tương quan, clustermap
+seaborn>=0.13.2,<0.14
+# Lưu dữ liệu dạng Parquet (nhanh, nhỏ, giữ kiểu dữ liệu)
+pyarrow>=22.0.0,<27
+# Gọi SSI REST API
+requests>=2.32,<3
+# Đọc SSI_API_KEY/SSI_API_SECRET từ .env mà không in ra màn hình
+python-dotenv>=1.0,<2
+# Kiểm thử tự động (thư mục tests/)
+pytest>=8.0,<10
+# Dashboard Chế độ 1 — xem kết quả đã có, chỉ đọc (src/dashboard/). Phiên bản đã cài và kiểm tra ngày 29/11/2026.
+streamlit==1.67.0
+
+# ---------------- TÙY CHỌN ----------------
+# Notebook: chọn MỘT trong hai
+#   (a) Chỉ chạy notebook trong VS Code -> nhẹ, đủ dùng:
+# ipykernel>=7.0,<8
+#   (b) Bộ Jupyter đầy đủ (JupyterLab + Notebook trong trình duyệt, ~60 gói phụ thuộc):
+# jupyter>=1.1,<2
+#
+# Cây khung tối thiểu (MST) / mạng lưới tương quan:
+# networkx>=3.5,<4
+# Kiểm định thống kê, hồi quy (vd. so sánh tương quan 2 giai đoạn):
+# statsmodels>=0.14.5,<0.16
+# Thanh tiến trình khi thu thập dữ liệu:
+# tqdm>=4.66,<5

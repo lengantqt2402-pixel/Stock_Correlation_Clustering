@@ -1,0 +1,31 @@
+{
+  "n": 300,
+  "nan": 0,
+  "max_asymmetry": 0.0,
+  "diag_all_zero": true,
+  "min_offdiag": 0.4138198749583305,
+  "max_offdiag": 1.66586374547339,
+  "zero_offdiag": 0,
+  "triangle_violations": 0,
+  "triangle_worst_excess": 0.0,
+  "triangle_tol": 1e-09,
+  "triangle_policy": "informational only — run continues; matrix NOT modified (no PSD correction)",
+  "exact_tied_distance_values": 0,
+  "pearson_finite": true,
+  "pearson_min_offdiag": -0.3875510092413159,
+  "pearson_max_offdiag": 0.9143765555447358,
+  "pearson_max_asymmetry": 0.0,
+  "pearson_diag_all_one": true,
+  "max_abs_diff_vs_sqrt_2_1_minus_rho": 0.0,
+  "metadata": {
+    "n_symbols": 300,
+    "n_expected": 300,
+    "unique": true,
+    "blank_or_null": 0,
+    "board_counts": {
+      "HOSE": 208,
+      "HNX": 52,
+      "UPCOM": 40
+    }
+  }
+}

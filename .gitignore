@@ -1,0 +1,55 @@
+# ============================================================
+# 1. BÍ MẬT — KHÔNG BAO GIỜ commit
+# ============================================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials*.json
+*token*.json
+
+# ============================================================
+# 2. MÔI TRƯỜNG PYTHON
+# ============================================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ============================================================
+# 3. DỮ LIỆU — không đưa lên git (dung lượng lớn, điều khoản SSI
+#    chưa rõ về phân phối lại). Chỉ giữ file .gitkeep và README.
+# ============================================================
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+data/reference/*
+!data/**/.gitkeep
+!data/**/README.md
+
+# Định dạng dữ liệu lớn ở bất kỳ đâu ngoài src/tests
+*.parquet
+*.feather
+*.db
+*.sqlite
+
+# Log có thể chứa URL/tham số gọi API
+logs/
+*.log
+
+# ============================================================
+# 4. HỆ ĐIỀU HÀNH / EDITOR
+# ============================================================
+Thumbs.db
+desktop.ini
+.DS_Store
+.streamlit/secrets.toml
+*.tmp
+*.bak

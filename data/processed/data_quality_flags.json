@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-25",
+  "approved_by_owner": "2026-11-25 (V2 scope message)",
+  "flags": [
+    {
+      "symbol": "VNINDEX",
+      "trading_date": "2022-08-24",
+      "flag": "SUSPECTED_DUPLICATE_IN_SUMMARY",
+      "detail": "securitiesSummary (run ssi_verification_20261125T104623_925225Z) trả 2 bản ghi khác nhau ở totalMatchValue/totalDealValue. OHLC: trùng giống hệt, đã EXACT_DUPLICATE_REMOVED ở processed; raw giữ nguyên.",
+      "do_not_use_fields": [
+        "securitiesSummary.totalMatchValue",
+        "securitiesSummary.totalDealValue"
+      ],
+      "ohlc_kept": true
+    },
+    {
+      "symbol": "ACV",
+      "flag": "MISSING_SESSIONS_NOT_VERIFIED",
+      "dates": [
+        "2020-01-10",
+        "2020-01-13",
+        "2020-01-14",
+        "2021-07-22",
+        "2021-07-23",
+        "2021-07-26",
+        "2021-07-27",
+        "2021-07-28",
+        "2021-07-29"
+      ],
+      "policy": "Không nội suy, không điền giá; không dùng lịch VNINDEX làm bằng chứng ACV phải có giao dịch.",
+      "dates_source": "evidence.json dates_only_in_summary (ACV)"
+    }
+  ]
+}

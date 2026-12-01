@@ -1,0 +1,68 @@
+{
+  "case": "resid_normal_2024",
+  "primary_K": 8,
+  "n_min_common_obs": 231,
+  "delta": 0.0657951694959769,
+  "note": "delta = 1/sqrt(n_min) là ngưỡng thực dụng về độ lớn, không phải kiểm định thống kê; nhãn không mang ý nghĩa thống kê hay kinh tế.",
+  "comparison_1": {
+    "median_core_b0": -0.03936749672113747,
+    "median_core_b1": 0.012098417523897405,
+    "delta1": 0.051465914245034876,
+    "core_in_bottom30_b0": 12,
+    "core_in_bottom30_b1": 0,
+    "icb_banks_in_bottom30_b0": 17,
+    "icb_banks_in_bottom30_b1": 0,
+    "bottom10_b0": [
+      "VCB",
+      "BID",
+      "CTG",
+      "TCB",
+      "ACB",
+      "MBB",
+      "VC3",
+      "VPB",
+      "HDB",
+      "VNM"
+    ],
+    "bottom10_b1": [
+      "API",
+      "IDJ",
+      "SGP",
+      "VGI",
+      "PHP",
+      "APS",
+      "VC7",
+      "NHA",
+      "TVN",
+      "VOS"
+    ],
+    "spearman_rho_bar": -0.36040978233091453,
+    "label": "not_sensitive"
+  },
+  "comparison_2": {
+    "n_pairs": 66,
+    "delta2": 0.17750795591539043,
+    "rho_b0_min_median_max": [
+      -0.03052958452367444,
+      0.18950241412022378,
+      0.4674654554898911
+    ],
+    "rho_b1_min_median_max": [
+      0.2033273705810038,
+      0.3674635391704723,
+      0.6408648392032038
+    ],
+    "n_pairs_abs_diff_ge_delta": 66,
+    "n_pairs_positive_b0": 64,
+    "n_pairs_positive_b1": 66,
+    "label": "sensitive"
+  },
+  "comparison_3": {
+    "J3_exact": "1/4",
+    "J3": 0.25,
+    "core_count_b1": 12,
+    "core_all12_b1": true,
+    "label": "sensitive"
+  },
+  "aggregate_label": "sensitive"
+}

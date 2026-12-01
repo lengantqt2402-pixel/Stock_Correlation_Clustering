@@ -1,0 +1,24 @@
+{
+  "n_valid_replicates": 300,
+  "share_le_J3": 0.0,
+  "share_lt_J3": 0.0,
+  "replicate_J_min_q25_median_q75_max": [
+    0.275,
+    0.5,
+    0.6,
+    0.690625,
+    0.8823529411764706
+  ],
+  "note": "Chỉ mô tả thứ cấp; không dùng để phân loại.",
+  "p2a_labels": {
+    "run": "stability_resid_normal_2024_B300_L6_20261128T144251_926592Z",
+    "path": "bootstrap/labels_k8.csv",
+    "sha256": "ac105ac2e953a5434ca3e42040e28a799dec6a6ef980d4e9a3e47b932c598b1c",
+    "verified": [
+      "SHA256SUMS.txt",
+      "actual",
+      "manifest.json",
+      "pinned"
+    ]
+  }
+}

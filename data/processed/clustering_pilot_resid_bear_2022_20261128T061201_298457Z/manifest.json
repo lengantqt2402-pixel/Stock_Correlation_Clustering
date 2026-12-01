@@ -1,0 +1,90 @@
+{
+  "run_dir": "clustering_pilot_resid_bear_2022_20261128T061201_298457Z",
+  "case": "resid_bear_2022",
+  "created_utc": "2026-11-28T06:12:01+00:00",
+  "finished_utc": "2026-11-28T06:12:07+00:00",
+  "inputs": {
+    "case": "resid_bear_2022",
+    "case_label": "Market-adjusted Bear 2022",
+    "period": "bear_2022",
+    "branch": "resid",
+    "branch_meaning": "market-adjusted: per-period OLS residuals on VNINDEX log return",
+    "pre_clustering_run": "pre_clustering_20261126T113104_788184Z",
+    "pre_clustering_sha256": {
+      "correlation/bear_2022_resid_pearson_distance.csv": "3b4c398cc0218415877724ae0a4995ccae5ecda69567737cb8637250e7f96444",
+      "correlation/bear_2022_resid_pearson.csv": "585184fa983cb504a7049b9e70351f95d9b4ea4294ec18d4315f7aca9ba414d7"
+    },
+    "return_correlation_run": "return_correlation_20261126T111414_487194Z",
+    "return_correlation_sha256": {
+      "metadata/main_symbols.csv": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7"
+    },
+    "files": [
+      {
+        "source": "pre_clustering",
+        "run": "pre_clustering_20261126T113104_788184Z",
+        "path": "correlation/bear_2022_resid_pearson_distance.csv",
+        "sha256": "3b4c398cc0218415877724ae0a4995ccae5ecda69567737cb8637250e7f96444",
+        "verified": [
+          "actual",
+          "pinned",
+          "SHA256SUMS.txt",
+          "manifest.json"
+        ]
+      },
+      {
+        "source": "pre_clustering",
+        "run": "pre_clustering_20261126T113104_788184Z",
+        "path": "correlation/bear_2022_resid_pearson.csv",
+        "sha256": "585184fa983cb504a7049b9e70351f95d9b4ea4294ec18d4315f7aca9ba414d7",
+        "verified": [
+          "actual",
+          "pinned",
+          "SHA256SUMS.txt",
+          "manifest.json"
+        ]
+      },
+      {
+        "source": "return_correlation",
+        "run": "return_correlation_20261126T111414_487194Z",
+        "path": "metadata/main_symbols.csv",
+        "sha256": "b3b1a3034f8d0827c2b49aab411d4b7370deff947639e4ce4c3bde37b7f3c8b7",
+        "verified": [
+          "actual",
+          "pinned",
+          "SHA256SUMS.txt",
+          "manifest.json"
+        ]
+      }
+    ]
+  },
+  "code_sha256": {
+    "src/analysis/clustering.py": "7db7a5c052fe96124a3fcae92d3bb708de434f220ce9a267daf06109b3f6068f",
+    "src/visualization/clustering_figures.py": "13d5f34fe86a2c7352610681a8876f2c2b9155752a5179aa516a75da8d04a9e9",
+    "src/analysis/pre_clustering.py": "44dfcb4daa0106f5f30c7e94016f54051a3c601a54832c1e5382731dbad9159e",
+    "src/visualization/correlation_figures.py": "b362f78cc2c7fd83132abd2b824489ac44f5cd8036c468ab2e6cdef0dd3b2d65"
+  },
+  "versions": {
+    "python": "3.14.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "files": {
+    "diagnostics/cluster_by_exchange.csv": "de738ba45d2ef3927aed4a2dc427d943618b78f4d73d5dafb584da89b175be8d",
+    "diagnostics/cluster_sizes_by_k.csv": "e3e3133ac365b1a6dfc61f1ac99b9c3f6ca5e96045060a8dafcbbee615ae14ac",
+    "diagnostics/input_validation.json": "92bcd3418f87dfdb840e394bc2761ab405567a4b716fc1e3d089eb719b741f59",
+    "diagnostics/silhouette_by_k.csv": "6d3c374094898d83cbdcaaa29a7e65dbee338bb2ec38edda0ffcf3e6b11bdf8d",
+    "diagnostics/silhouette_samples_by_k.csv": "8b3458539d21794aa2103a3e2e8d8b55707d3df5fb4a7562d06508505b75bb01",
+    "diagnostics/thd_by_k.csv": "cfd58123a535c1f71e2fc5a9607ec64618683a18c8fc7e4a075a235583052012",
+    "figures/cluster_sizes_by_k.png": "4f310eff0909a6c4566617dd0a586f26f9be317a1c305dfc8de765805389df57",
+    "figures/dendrogram_resid_bear_2022_average.png": "66a6aa2995b3bd92c9281d811efafeaa83bda6bdc5b9765b1dfe178abf505a9b",
+    "figures/silhouette_by_k.png": "837e8a240e9de83bf9061d88c8b63749dedf18d57014a870dd857c339acff314",
+    "metadata/run_config.json": "722d3672d23487adf13d04c33c2733ae10b5f159ccf1ef476c78849aa0719a6a",
+    "reference/cluster_labels_k2_k10.csv": "d5d417b8f360eaadbb996e870f920148556d6b418235a332153eebfe3749e9ca",
+    "reference/cophenetic.json": "9392c4ff1fc4157af09f7d4b18cf3613ff7d2ba6e12885aed6a9464886045309",
+    "reference/linkage_matrix.csv": "c74bff67309c7f904b01dceda276b85f0276eb79e0ec2d38db3bb0c7a882cd66",
+    "reference/merge_heights.json": "1f3500a5bba393e633994a96470baae727aa0d97fb40c57c1ca7a4ad201ec716"
+  }
+}

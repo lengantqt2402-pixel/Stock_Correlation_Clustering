@@ -1,0 +1,68 @@
+{
+  "case": "resid_bear_2022",
+  "primary_K": 8,
+  "n_min_common_obs": 195,
+  "delta": 0.0716114874039433,
+  "note": "delta = 1/sqrt(n_min) là ngưỡng thực dụng về độ lớn, không phải kiểm định thống kê; nhãn không mang ý nghĩa thống kê hay kinh tế.",
+  "comparison_1": {
+    "median_core_b0": -0.004882158325298871,
+    "median_core_b1": 0.009095209363676948,
+    "delta1": 0.013977367688975818,
+    "core_in_bottom30_b0": 8,
+    "core_in_bottom30_b1": 0,
+    "icb_banks_in_bottom30_b0": 12,
+    "icb_banks_in_bottom30_b1": 0,
+    "bottom10_b0": [
+      "VCB",
+      "MSN",
+      "VIC",
+      "BID",
+      "CTG",
+      "VNM",
+      "SSB",
+      "SAB",
+      "VHM",
+      "GAS"
+    ],
+    "bottom10_b1": [
+      "DIG",
+      "PVC",
+      "LDG",
+      "CEO",
+      "L14",
+      "PVD",
+      "HDC",
+      "IDJ",
+      "HQC",
+      "IDI"
+    ],
+    "spearman_rho_bar": -0.4526685852065023,
+    "label": "not_sensitive"
+  },
+  "comparison_2": {
+    "n_pairs": 66,
+    "delta2": 0.14457425225787804,
+    "rho_b0_min_median_max": [
+      0.05757247831947477,
+      0.26563772807182345,
+      0.5231361687447242
+    ],
+    "rho_b1_min_median_max": [
+      0.11978608456747585,
+      0.4015076458511303,
+      0.6222030086405739
+    ],
+    "n_pairs_abs_diff_ge_delta": 61,
+    "n_pairs_positive_b0": 66,
+    "n_pairs_positive_b1": 66,
+    "label": "sensitive"
+  },
+  "comparison_3": {
+    "J3_exact": "14/59",
+    "J3": 0.23728813559322035,
+    "core_count_b1": 12,
+    "core_all12_b1": true,
+    "label": "sensitive"
+  },
+  "aggregate_label": "sensitive"
+}
