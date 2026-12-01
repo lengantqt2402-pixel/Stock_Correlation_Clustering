@@ -29,6 +29,7 @@ python-dotenv>=1.0,<2
 pytest>=8.0,<10
 # Dashboard Chế độ 1 — xem kết quả đã có, chỉ đọc (src/dashboard/). Phiên bản đã cài và kiểm tra ngày 29/11/2026.
 streamlit==1.67.0
+altair==6.3.0
 
 # ---------------- TÙY CHỌN ----------------
 # Notebook: chọn MỘT trong hai
